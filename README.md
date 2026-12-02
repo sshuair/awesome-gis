@@ -125,6 +125,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [Skyline](http://www.skylineglobe.com/SkylineGlobe/corporate/Default.aspx?) - 3D desktop and web-based applications, enabling an enterprise to build, edit, navigate, query, and analyze realistic 3D environments.
 - [World Wind](http://worldwind.arc.nasa.gov/java/) -  An SDK (software development kit) that software engineers can use to build their own applications
 - [LAStools](https://rapidlasso.de/product-overview/) -  A collection of 52 highly efficient, batch-scriptable, multicore command-line tools for processing point clouds. The tools can also be run via a native GUI (laslook) and are available as toolboxes (QGIS, ArcGIS Pro, FME, Erdas)
+* [Play Size Comparison — True-Area LAEA Country & 3D Scale Explorer](https://playsizecomparison.com/country-size-comparison) - Interactive Lambert Azimuthal Equal-Area (LAEA) country true-area overlay and 269-object 3D real-world scale visualizer in the browser (free, zero ads).
 
 ## Web Map Servers
 - [ArcGIS Server](http://server.arcgis.com/) - A GIS server for enterprise application.
