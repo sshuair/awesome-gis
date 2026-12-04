@@ -1028,6 +1028,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 
 ## Amazing Map Sites
 - [Amazing Maps](http://amazing-maps.tumblr.com/)
+- [Atlas Anatolia](https://atlasanatolia.com/) - Interactive MapLibre GL JS archaeological atlas of 312 excavated ancient sites worldwide with regional historical maps, chronological timelines, and open CC BY-SA 4.0 GeoJSON/CSV exports.
 - [MGuide](https://mguide.app) - Interactive campus map for the University of Michigan with 354 buildings, real-time bus tracking, and walking directions. Built with MapLibre GL JS.
 - [Beijing City Lab](http://www.beijingcitylab.com/)
 - [Cartography and Geovisualization Group at Oregon State University](http://cartography.oregonstate.edu/)
