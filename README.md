@@ -977,6 +977,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [GeoCommons ](http://geocommons.com/) - A community contributed collection of open data from around the world
 
 - **Data Site**
+    - [Audiala Places](https://github.com/audiala/open-data) - CC BY 4.0 geospatial dataset (GeoJSON & CSV, [Zenodo DOI](https://doi.org/10.5281/zenodo.24847659)) of 33,289 Wikidata-linked cultural landmarks and travel POIs across 93 countries and 11 languages.
     - [Geofabrik](http://download.geofabrik.de/)
     - [Geo Maps](https://github.com/simonepri/geo-maps) - High Quality GeoJSON maps programmatically generated.
     - [Global cities Shapefile data](http://download.bbbike.org/osm/bbbike/)
