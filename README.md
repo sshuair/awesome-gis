@@ -227,6 +227,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 * [ArcGIS Maps SDK for Java](https://developers.arcgis.com/java/) - Build 2D and 3D mapping applications for Windows, Linux, and macOS in Java supported by Esri.
 - [API Status Check](https://apistatuscheck.com) - Monitor the status and uptime of 120+ popular developer APIs in real-time
 - [ArcGIS Maps SDK for Qt](https://developers.arcgis.com/qt/) -  Build 2D and 3D native mapping apps for Windows, macOS, Linux, or Android in Qt supported by Esri.
+- [GeoKernel](https://geokernel.io/) - Native GIS SDK for offline 2D maps, 3D terrain and globes in Qt/C++, .NET, Python, Electron and Rust desktop apps (commercial, 14-day trial).
 
 ## Deep Learning
 ### Deep Learning Framework for Geospatial
