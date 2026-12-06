@@ -1014,6 +1014,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 ## Awesome-Awesome
 - [awesome-arcgis](https://github.com/esri-es/awesome-arcgis/) - Resource list / Wiki for ArcGIS users and developers.
 - [awesome-arcgis-developers](https://github.com/Esri/awesome-arcgis-developers)- A curated list of resources to help you with ArcGIS development.
+- [awesome-digital-civil-engineering](https://github.com/Ayberkrk/awesome-digital-civil-engineering) - Open source tools and datasets for civil and infrastructure engineering, including geospatial analysis, remote sensing, point clouds and digital twins.
 - [awesome-earthobservation-code](https://github.com/acgeospatial/awesome-earthobservation-code) - curated list of awesome tools, tutorials, code, helpful projects, links, stuff about Earth Observation and Geospatial stuff!
 - [Awesome-GEE](https://github.com/giswqs/Awesome-GEE) - A curated list of Google Earth Engine resources.
 - [awesome-geojson](https://github.com/tmcw/awesome-geojson) - GeoJSON utilities that will make your life easier.
