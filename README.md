@@ -985,6 +985,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Harvard Dataverse](https://dataverse.harvard.edu/)
     - [Los Angeles GeoHub](http://geohub.lacity.org/)
     - [metro extracts](https://mapzen.com/data/metro-extracts/) - City-sized portions of OpenStreetMap
+    - [MuniMCP (US Building Permits)](https://munimcp.com) - Normalized live & historical US municipal building permits, parcel/APN history, and contractor activity across 200 cities in all 50 states via REST, MCP, and Python (`pip install munimcp`). [Dataset](https://github.com/datagoosedev/us-building-permits-dataset)
     - [NetworkRepository.com](http://networkrepository.com/index.php) - The First Interactive Network Repository with Visual Analytics
     - [NYC Open Data](https://nycopendata.socrata.com/)
     - [NYC Taxi & Limousine Commission - Trip Record Data](http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml)
