@@ -1049,6 +1049,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
 - [thematicmapping](http://blog.thematicmapping.org/)
+- [World Geography Data Atlases](https://world-geography.com/world-data/) - Free interactive Equal Earth choropleth country atlases across 14 global indicators with 1200x675 PNG map card export and citations, plus a Mercator true-size comparator and 107 browser-based map quizzes.
 
 ## Other
 ### Data Formats
