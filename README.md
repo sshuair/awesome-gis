@@ -551,6 +551,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [dsm2dtm](https://github.com/seedlit/dsm2dtm) - Python library for converting Digital Surface Models (DSMs) to Digital Terrain Models (DTMs).
 - [eo-box](https://github.com/benmack/eo-box) - Earth observation processing framework for machine learning in Python.
 - [EODAG](https://eodag.readthedocs.io/en/latest/) - Command line tool and a plugin-oriented Python framework for searching, aggregating results and downloading remote sensed images while offering a unified API for data access regardless of the data provider.
+- [esri-package-unpack](https://github.com/shenjiayi692-maker/esri-package-unpack) - Command-line tool that unpacks Esri .lpk/.lpkx/.mpk/.mpkx packages and zipped file geodatabases and converts their vector layers to Shapefile, GeoPackage, GeoJSON, KML or CSV with 7-Zip and GDAL.
 - [felicette](https://github.com/plant99/felicette) - Satellite imagery for dummies.
 - [Fiona](http://github.com/toblerity/fiona/) - IO for GIS Data writted by Python
 - [FreeType](https://code.google.com/archive/p/freetype-py/) - For converting font glyphs to polygons.
