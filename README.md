@@ -128,6 +128,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 
 ## Web Map Servers
 - [ArcGIS Server](http://server.arcgis.com/) - A GIS server for enterprise application.
+- [Atlas](https://github.com/zeSchlausKwab/atlas) - Self-hosted, cryptographically verified map stack compiling OSM PBF and ocean polygons into immutable `.atlas` v4 archives served via static HTTPS 206 Range or FIPS mesh, with Rust/WASM WebGL2 3D rendering, offline MLD routing, search, and AI spatial chat.
 - [Baremaps](https://www.baremaps.com/) -  Apache Baremaps is a toolkit and a set of infrastructure components for creating, publishing, and operating online maps.
 - [deegree](http://www.deegree.org/) - An open source software for spatial data infrastructures and the geospatial web
 - [GeoDjango](https://docs.djangoproject.com/en/3.1/ref/contrib/gis/) - A GIS server built with python web framework -- django
