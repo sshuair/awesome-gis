@@ -985,6 +985,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Harvard Dataverse](https://dataverse.harvard.edu/)
     - [Los Angeles GeoHub](http://geohub.lacity.org/)
     - [metro extracts](https://mapzen.com/data/metro-extracts/) - City-sized portions of OpenStreetMap
+    - [Miami in Progress](https://whatsonmiami.com/data/#miami-in-progress) - 104 towers under construction, approved or proposed in Miami, with status, height, homes, coordinates, reported construction loans and a source link for each fact (CSV, JSON and GeoJSON, CC BY 4.0).
     - [NetworkRepository.com](http://networkrepository.com/index.php) - The First Interactive Network Repository with Visual Analytics
     - [NYC Open Data](https://nycopendata.socrata.com/)
     - [NYC Taxi & Limousine Commission - Trip Record Data](http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml)
