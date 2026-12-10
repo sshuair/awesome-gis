@@ -926,7 +926,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 ### DaaS
 - [Descartes Labs](https://www.descarteslabs.com/solutions.html) - A platform for complex global systems.
 - [Google Earth Engine](https://earthengine.google.com/) - A planetary-scale platform for Earth science data & analysis.
-- [Invariant Earth](https://docs.invariant-ai.com/) - Data infrastructure for the physical world: one API and MCP server over 500+ data sources and 1,000+ U.S. fields on land, power, water, hazards, permits and maritime.
+- [Isotach](https://docs.isotach.ai/) - Data about any US place from an address or coordinate: power and the grid, land, parcels and owners, flood and hazards, permits. Also an MCP server.
 - [Radiant Earth](https://www.radiant.earth/) - A platform for connecting people globally to Earth imagery, geospatial data, tools and knowledge to meet the world’s most critical challenges.
 
 ### SaaS
