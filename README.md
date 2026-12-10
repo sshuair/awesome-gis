@@ -1049,6 +1049,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
 - [thematicmapping](http://blog.thematicmapping.org/)
+- [World in Layers](https://worldinlayers.com/) - Free atlas of cited climate, weather, sea temperature, earthquake, magnetic field and Japan hazard-zone layers, with month-by-month pages for 620 towns.
 
 ## Other
 ### Data Formats
