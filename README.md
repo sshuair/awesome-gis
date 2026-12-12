@@ -161,6 +161,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [D3.js](https://d3js.org/) - A JavaScript library for manipulating documents based on data
 - [Echarts](http://echarts.baidu.com/) - A user-friendly data visualisation library supported by Baidu
 - [geomajas-client javascript](http://www.geomajas.org/client-javascript) - Open source JavaScript mapping API for cool maps and apps
+- [GisBuilder](https://github.com/ignaciofagian/gisbuilder) - Open source, configuration-driven web GIS app builder on MapLibre GL JS, with widgets, layout themes, a visual builder and a converter for ArcGIS Web AppBuilder apps.
 - [Google Maps Javascript API](https://developers.google.com/maps/) - A JavaScript api for google map
 - [jVectorMap](http://jvectormap.com/) - A vector-based, cross-browser and cross-platform component for interactive geography-related data visualization on the web. [Github Link](https://github.com/bjornd/jvectormap)
 - [L7](https://github.com/antvis/L7) - Large-scale WebGL-powered Geospatial Data Visualization By Ant Financial
