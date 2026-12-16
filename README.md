@@ -1048,6 +1048,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [roads to rome](http://roadstorome.moovellab.com/) - roads to ROME
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
+- [TERRA](https://meloza.app) - Interactive 3D GIS terrain globe showcasing 112 natural wonders across 23 countries with 624 vertical 4K mobile wallpapers and live lock-screen preview, built with MapLibre GL JS v5 and Terrarium DEM.
 - [thematicmapping](http://blog.thematicmapping.org/)
 
 ## Other
