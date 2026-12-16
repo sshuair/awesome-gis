@@ -245,6 +245,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 ### Deep Learning Datasets
 - [awesome-remote-sensing-change-detection](https://github.com/wenhwu/awesome-remote-sensing-change-detection) - List of datasets, codes, researchers and contests related to remote sensing change detection.
 - [awesome-satellite-imagery-datasets](https://github.com/chrieke/awesome-satellite-imagery-datasets) - List of satellite imagery datasets with annotations for computer vision and deep learning.
+- [GeoNatureAgent Benchmark](https://github.com/gabrielireland/GeoNatureAgent_Benchmark) - Open benchmark that tests whether AI agents answer nature and land questions with real map tools.
 
 ## Map Render Engine
 
