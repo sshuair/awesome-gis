@@ -442,6 +442,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [mapshaper](https://github.com/mbloch/mapshaper) - Tools for editing Shapefile, GeoJSON, TopoJSON and CSV files.
 - [Moveet](https://github.com/ivannovazzi/moveet) - Real-time vehicle fleet simulator with A* pathfinding on real road networks.
 - [NASA WebWorldWind](https://github.com/NASAWorldWind/WebWorldWind) - The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages.
+- [national-grids](https://github.com/dronebpl/national-grids) - Dependency-free coordinate conversion from ETRS89/WGS84 to 89 national grids, UTM, MGRS and 123 US State Plane zones. Checked against PROJ to 1 mm.
 - [OpenLayers](http://openlayers.org/)  - Open source AJAX library.
 - [OSM Building](https://osmbuildings.org/) - A JavaScript library for visualizing OpenStreetMap building geometry on 2D and 3D maps.
 - [osm-static-maps](https://github.com/jperelli/osm-static-maps) - Openstreetmap static maps is a nodejs lib, CLI and server to create map images based on tiles + layers. Inspired on google static map service.
