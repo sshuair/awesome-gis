@@ -994,7 +994,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [pm2.5-China](http://www.pm25.in/)
     - [T-Drive trajectory data sample](http://research.microsoft.com/apps/pubs/default.aspx?id=152883)
     - [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) - Free sample of 1,000 historical used-condominium transaction records from Tokyo's 23 wards in 2025, sourced from Japan's Ministry of Land, Infrastructure, Transport and Tourism, with search and CSV export.
-    - - [USGS Remote Sensing Image](http://earthexplorer.usgs.gov/)
+    - [USGS Remote Sensing Image](http://earthexplorer.usgs.gov/)
     - [WorldPop](http://www.worldpop.org.uk/)
     - [Citi Bike Trip Histories](https://www.citibikenyc.com/system-data)
     - [Crime Brasil](https://crimebrasil.com.br) - Brazilian crime incidents geocoded by neighborhood (RS, 2.99M records) and municipality (MG, RJ) with free REST API.
