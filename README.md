@@ -551,6 +551,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [dsm2dtm](https://github.com/seedlit/dsm2dtm) - Python library for converting Digital Surface Models (DSMs) to Digital Terrain Models (DTMs).
 - [eo-box](https://github.com/benmack/eo-box) - Earth observation processing framework for machine learning in Python.
 - [EODAG](https://eodag.readthedocs.io/en/latest/) - Command line tool and a plugin-oriented Python framework for searching, aggregating results and downloading remote sensed images while offering a unified API for data access regardless of the data provider.
+- [eu-traces-geojson-fixer](https://github.com/Liux1663/eu-traces-geojson-fixer) - Zero-dependency Python CLI and client-side validator to auto-repair RFC-7946 GeoJSON polygons (unclosed rings, doughnut interior holes, swapped axes, self-intersections) for EU TRACES NT / EUDR Regulation 2023/1115.
 - [felicette](https://github.com/plant99/felicette) - Satellite imagery for dummies.
 - [Fiona](http://github.com/toblerity/fiona/) - IO for GIS Data writted by Python
 - [FreeType](https://code.google.com/archive/p/freetype-py/) - For converting font glyphs to polygons.
