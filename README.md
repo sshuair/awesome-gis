@@ -977,6 +977,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [GeoCommons ](http://geocommons.com/) - A community contributed collection of open data from around the world
 
 - **Data Site**
+    - [de440s-eclipse-2027](https://github.com/nderkowski/de440s-eclipse-2027) - Geocoded CSV/JSON dataset of 392 towns (lat/lon, path-edge distance, local contact times, totality, August cloud cover) for the 2 August 2027 total solar eclipse (JPL DE440s, NASA POWER, CC BY 4.0).
     - [Geofabrik](http://download.geofabrik.de/)
     - [Geo Maps](https://github.com/simonepri/geo-maps) - High Quality GeoJSON maps programmatically generated.
     - [Global cities Shapefile data](http://download.bbbike.org/osm/bbbike/)
