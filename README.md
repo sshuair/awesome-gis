@@ -977,6 +977,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [GeoCommons ](http://geocommons.com/) - A community contributed collection of open data from around the world
 
 - **Data Site**
+    - [Barometric Pressure Volatility Dataset](https://github.com/StoicEnso/barometric-pressure-volatility-dataset) - Open CSV dataset of 15-city barometric pressure drop velocity, 6-hourly MSL pressure timelines, and ISA baseline tables (CC BY 4.0).
     - [Geofabrik](http://download.geofabrik.de/)
     - [Geo Maps](https://github.com/simonepri/geo-maps) - High Quality GeoJSON maps programmatically generated.
     - [Global cities Shapefile data](http://download.bbbike.org/osm/bbbike/)
