@@ -983,6 +983,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Global LUCC data (30m)](http://data.ess.tsinghua.edu.cn/)
     - [Gridded Population of the World (GPW), v3 | SEDAC](http://sedac.ciesin.columbia.edu/data/collection/gpw-v3)
     - [Harvard Dataverse](https://dataverse.harvard.edu/)
+    - [Japan Tea-Growing Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data) - Verified RFC 7946 GeoJSON, CSV, JSON, and seasonal harvest calendar covering Japan's 19 tea-growing prefectures from MAFF statistics (CC BY 4.0 / Japan PDL 1.0).
     - [Los Angeles GeoHub](http://geohub.lacity.org/)
     - [metro extracts](https://mapzen.com/data/metro-extracts/) - City-sized portions of OpenStreetMap
     - [NetworkRepository.com](http://networkrepository.com/index.php) - The First Interactive Network Repository with Visual Analytics
