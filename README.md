@@ -994,6 +994,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [pm2.5-China](http://www.pm25.in/)
     - [T-Drive trajectory data sample](http://research.microsoft.com/apps/pubs/default.aspx?id=152883)
     - [USGS Remote Sensing Image](http://earthexplorer.usgs.gov/)
+    - [US Metro Building Permits Open-Data Dataset](https://github.com/StoicEnso/us-metro-building-permits-dataset) - Normalized 1,800-row sample of public US municipal building permits across 18 metros with valuation coverage and source URLs (CC BY 4.0).
     - [WorldPop](http://www.worldpop.org.uk/)
     - [Citi Bike Trip Histories](https://www.citibikenyc.com/system-data)
     - [Crime Brasil](https://crimebrasil.com.br) - Brazilian crime incidents geocoded by neighborhood (RS, 2.99M records) and municipality (MG, RJ) with free REST API.
