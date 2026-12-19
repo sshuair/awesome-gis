@@ -977,6 +977,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [GeoCommons ](http://geocommons.com/) - A community contributed collection of open data from around the world
 
 - **Data Site**
+    - [Far Out 2027 Global Expedition Dataset](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/) - CC BY 4.0 GeoJSON and CSV dataset of 672+ verified global expeditions and 170+ multi-day routes across 92 countries with coordinates, elevations, and permit windows (DOI 10.5281/zenodo.25139925).
     - [Geofabrik](http://download.geofabrik.de/)
     - [Geo Maps](https://github.com/simonepri/geo-maps) - High Quality GeoJSON maps programmatically generated.
     - [Global cities Shapefile data](http://download.bbbike.org/osm/bbbike/)
