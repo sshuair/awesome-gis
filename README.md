@@ -1049,6 +1049,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
 - [thematicmapping](http://blog.thematicmapping.org/)
+- [TreeRemovalRules](https://treeremovalrules.com/) - Free municipal lookup of residential tree-removal permit thresholds, 4.5-ft DBH cutoffs, and heritage canopy rules across 320 US and Canadian cities, cited to primary ordinances.
 
 ## Other
 ### Data Formats
