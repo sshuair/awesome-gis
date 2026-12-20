@@ -424,6 +424,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [Geokit](https://github.com/developmentseed/geokit) - Geokit is a command-line interface (CLI) tool written in javascript, that contains all the basic functionalities for measurements, conversions and operations of geojson files.
 - [GeoNode](http://geonode.org/) - Open Source Geospatial Content Management System.
 - [geotiff.js](https://github.com/geotiffjs/geotiff.js) - geotiff.js is a small library to parse TIFF files for visualization or analysis.
+- [GISKnife](https://github.com/reed-soul/gisknife) - Local-first dual-engine GIS CLI (Node/TS + Python/uv + DuckDB Spatial + WASM) with 6 GeoAI Agent Skills covering 6,985+ EPSG projections, geometry QA, QGIS 3/4, Sentinel-2 STAC, and HTML map previews.
 - [gmaps.js](https://github.com/hpneo/gmaps) - gmaps.js allows you to use the potential of Google Maps in a simple way.
 - [Google Maps API](https://developers.google.com/maps/documentation/javascript/?hl=pt-br)  - Google Maps API for JavaScript.
 - [Heatcanvas.js](https://github.com/sunng87/heatcanvas) - Yet another heatmap implementation for Javascript.
