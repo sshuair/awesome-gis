@@ -540,6 +540,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [ShapeReader](https://github.com/muka/ShapeReader) - A PHP library to parse ESRI Shape files.
 
 ### Python
+* [eudr-traces-preflight](https://github.com/Arthurdubois-dev/eudr-traces-preflight) - Zero-dependency Python CLI to pre-validate WGS84/CRS84 GeoJSON files against EU EUDR & TRACES NT geometry rules.
 - [ArcGIS Python API](https://developers.arcgis.com/python/) - ArcGIS API for Python is a Python library for working with maps and geospatial data, powered by web GIS.
 - [BlenderGIS](https://github.com/domlysz/BlenderGIS) - A blender addons to make the bridge between Blender and geographic data.
 - [Cartopy](http://scitools.org.uk/cartopy/) - A library providing cartographic tools for python for plotting spatial data.
