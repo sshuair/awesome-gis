@@ -993,6 +993,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Road511](https://road511.com) - Real-time traffic data API aggregating 511 systems from 65 US states and Canadian provinces (events, cameras, bridges, truck routes, GeoJSON-native).
     - [pm2.5-China](http://www.pm25.in/)
     - [T-Drive trajectory data sample](http://research.microsoft.com/apps/pubs/default.aspx?id=152883)
+    - [UK PRoW Closures](https://ukprow.veribulletin.com/) - Daily England & Wales footpath, bridleway, and National Trail temporary closure (TTRO) index from DfT D-TRO and OGL v3.0 council feeds with free JSON and RSS APIs.
     - [USGS Remote Sensing Image](http://earthexplorer.usgs.gov/)
     - [WorldPop](http://www.worldpop.org.uk/)
     - [Citi Bike Trip Histories](https://www.citibikenyc.com/system-data)
