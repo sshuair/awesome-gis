@@ -434,6 +434,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [koop](https://github.com/koopjs/koop): Transform geospatial data on the fly and serve as GeoJSON, Vector Tiles, Esri Feature Services and more.
 - [landspeed.js](https://github.com/springmeyer/landspeed.js) - WMS server using node-mapnik.
 - [Leaflet](http://leafletjs.com/)  - Open-Source JavaScript Library for Mobile-Friendly Interactive Maps.
+- [leaflet-geosearch](https://github.com/smeijer/leaflet-geosearch) - Address search control for Leaflet, with geocoding providers for OpenStreetMap, Photon, Esri, Google and more.
 - [leaflet-geoserver-request](https://github.com/iamtekson/leaflet-geoserver-request) - This is the small library which helps to connect geoserver with leaflet. Using this library, we can make WMS, WFS, getLegendGraphic, WMS-Image request.
 - [Leaflet TimeDimension](https://github.com/socib/Leaflet.TimeDimension) - Add time dimension capabilities on a Leaflet map.
 - [LuciadRIA](http://www.luciad.com/solutions/luciadria) - A JavaScript library for 3D globes and maps, with support for military symbology and desktop-like performance
