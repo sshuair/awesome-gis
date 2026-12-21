@@ -983,6 +983,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Global LUCC data (30m)](http://data.ess.tsinghua.edu.cn/)
     - [Gridded Population of the World (GPW), v3 | SEDAC](http://sedac.ciesin.columbia.edu/data/collection/gpw-v3)
     - [Harvard Dataverse](https://dataverse.harvard.edu/)
+    - [Historical Civil Time Zones and DST](https://github.com/dudumao6611/overseas-chinese-birth-timezone-data) - CSV and JSON reference data for historical UTC offsets and clock transitions in 14 IANA zones, useful when normalizing local timestamps in geographic datasets.
     - [Los Angeles GeoHub](http://geohub.lacity.org/)
     - [metro extracts](https://mapzen.com/data/metro-extracts/) - City-sized portions of OpenStreetMap
     - [NetworkRepository.com](http://networkrepository.com/index.php) - The First Interactive Network Repository with Visual Analytics
