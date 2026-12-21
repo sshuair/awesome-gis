@@ -993,6 +993,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Road511](https://road511.com) - Real-time traffic data API aggregating 511 systems from 65 US states and Canadian provinces (events, cameras, bridges, truck routes, GeoJSON-native).
     - [pm2.5-China](http://www.pm25.in/)
     - [T-Drive trajectory data sample](http://research.microsoft.com/apps/pubs/default.aspx?id=152883)
+    - [TossMap](https://tossmap.com/data/) - Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt
     - [USGS Remote Sensing Image](http://earthexplorer.usgs.gov/)
     - [WorldPop](http://www.worldpop.org.uk/)
     - [Citi Bike Trip Histories](https://www.citibikenyc.com/system-data)
