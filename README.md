@@ -1049,6 +1049,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
 - [thematicmapping](http://blog.thematicmapping.org/)
+- [WorldRewind](https://worldrewind.com/) - Interactive history globe with the borders of each period, story markers and printable maps by year.
 
 ## Other
 ### Data Formats
