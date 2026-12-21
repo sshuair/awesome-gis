@@ -1049,6 +1049,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
 - [thematicmapping](http://blog.thematicmapping.org/)
+- [Timeline Visualizer](https://unveilmap.com/tools/timeline-visualizer/) - Free in-browser map of a Google Timeline export (Timeline.json, location-history.json, Records.json) with routes, countries and kilometres; the file is never uploaded.
 
 ## Other
 ### Data Formats
