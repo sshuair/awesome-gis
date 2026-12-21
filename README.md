@@ -105,6 +105,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [eCognition](http://www.ecognition.com/suite/ecognition-developer) - A powerful development environment for object-based image analysis.
 - [ENVI](https://www.harris.com/solution/envi) :star2: - A geospatial imagery analysis and processing software.
 - [ERDAS IMAGINE](https://www.hexagongeospatial.com/products/power-portfolio/erdas-imagine) :star2: - A geospatial imagery analysis and processing software.
+- [flyhigher](https://github.com/Tommaso-Chiaronzi/flyhigher-drone-privacy) - Lowers the resolution of drone maps and photos before sharing, so people are harder to recognize, and keeps their location.
 - [Google Earth](https://www.google.com/earth/) - A computer program that renders a 3D representation of Earth based on satellite imagery.
 - [Google Earth Studio](https://www.google.com/earth/studio/) - An animation tool for Google Earth’s satellite and 3D imagery.
 - [GRASS GIS](https://grass.osgeo.org/) - A free and open source GIS software suite used for geospatial data management and analysis, image processing, graphics and maps production, spatial modeling, and visualization.
