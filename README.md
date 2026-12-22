@@ -993,6 +993,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Road511](https://road511.com) - Real-time traffic data API aggregating 511 systems from 65 US states and Canadian provinces (events, cameras, bridges, truck routes, GeoJSON-native).
     - [pm2.5-China](http://www.pm25.in/)
     - [T-Drive trajectory data sample](http://research.microsoft.com/apps/pubs/default.aspx?id=152883)
+    - [USCIS Census ZCTA5 to 119th Congressional District Dataset](https://github.com/ByKite/uscis-civics-test-dataset) - Public-domain (CC0-1.0) lookup table mapping 33,791 U.S. Census 2020 ZCTA5 ZIP codes to all 441 119th Congress House districts with <1% GIS polygon sliver filtering and live officeholder rosters (JSON/CSV).
     - [USGS Remote Sensing Image](http://earthexplorer.usgs.gov/)
     - [WorldPop](http://www.worldpop.org.uk/)
     - [Citi Bike Trip Histories](https://www.citibikenyc.com/system-data)
