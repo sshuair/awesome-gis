@@ -977,6 +977,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [GeoCommons ](http://geocommons.com/) - A community contributed collection of open data from around the world
 
 - **Data Site**
+    - [Firecrawl Alexandria (Places & Weather Data)](https://alexandria.firecrawl.dev/categories/places) - Access places, local business, and [weather](https://alexandria.firecrawl.dev/categories/weather) data providers alongside live web Search and Scrape into clean Markdown or structured data through one API, MCP, or CLI.
     - [Geofabrik](http://download.geofabrik.de/)
     - [Geo Maps](https://github.com/simonepri/geo-maps) - High Quality GeoJSON maps programmatically generated.
     - [Global cities Shapefile data](http://download.bbbike.org/osm/bbbike/)
