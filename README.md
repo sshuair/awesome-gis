@@ -95,6 +95,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [QGIS](http://qgis.org/en/site/) :star2: - A free and open source GIS.
 - [SAGA](http://www.saga-gis.org/en/index.html) - Open source system for automated geoscientific analyses.
 - [SharpMap](https://github.com/SharpMap/SharpMap) - An easy-to-use mapping library for use in web and desktop applications
+- [taiwan-gis-ai](https://github.com/thorughbred78ai-svg/taiwan-gis-ai) - Rust GIS layer explorer for Taiwan realtime weather, water and alert data with local Ollama Q&A and auto reports, bilingual zh-TW/English, MIT.
 - [TileMill](https://tilemill-project.github.io/tilemill/) - An open source map design studio, developed by a community of volunteer open source contributors
 - [uDig](http://udig.refractions.net/) - An open source (EPL and BSD) desktop application framework, built with Eclipse Rich Client (RCP) technology.
 - [Whitebox GAT](http://www.uoguelph.ca/~hydrogeo/Whitebox/) - An open source desktop GIS and remote sensing software package for general applications of geospatial analysis and data visualization.
