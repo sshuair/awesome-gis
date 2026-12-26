@@ -100,6 +100,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [Whitebox GAT](http://www.uoguelph.ca/~hydrogeo/Whitebox/) - An open source desktop GIS and remote sensing software package for general applications of geospatial analysis and data visualization.
 - [DIVA-GIS](https://www.diva-gis.org/) - DIVA-GIS is a free geographic information system software program used for the analysis of geographic data, in particular point data on biodiversity.
 - [Abc-Map](https://abc-map.fr/) - A lightweight and user-friendly Web GIS. Create, import data from various sources, export maps or share them online freely and easily.
+- [Land Area & Distance: GPS Map](https://land-area.okiapps.com/) - iOS satellite map and offline GPS area/perimeter calculator using WGS84 Karney math, 51 local units, polygon cutouts, KML/GPX/GeoJSON export, and PDF estimate summaries. ([App Store](https://apps.apple.com/us/app/id6845757316), Freemium)
 
 ## Remote Sensing Software
 - [eCognition](http://www.ecognition.com/suite/ecognition-developer) - A powerful development environment for object-based image analysis.
