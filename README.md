@@ -929,6 +929,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [Radiant Earth](https://www.radiant.earth/) - A platform for connecting people globally to Earth imagery, geospatial data, tools and knowledge to meet the world’s most critical challenges.
 
 ### SaaS
+- [AI-Cleanview Europa](https://liebreichsoftware.com/cleanview/) - European utility-scale energy and BESS project explorer combining German BNetzA MaStR (>= 1 MW, DL-DE-BY-2.0), UK NESO TEC (OGL v3.0), and Copernicus Sentinel-2 before/after optical comparisons, with a free 60-row CSV/JSON/Parquet sample.
 - [ArcGIS Online](https://developers.arcgis.com/) - Thousands of datasets and dozens of tools to manipulate, analyze and present data.
 - [Cartodb](http://cartodb.com/) - The easiest way to map and analyze your location data
 - [citytracking](http://citytracking.org/) - A two-year project, to change the way people view, talk about, utilize digital city services
