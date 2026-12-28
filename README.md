@@ -983,6 +983,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Global LUCC data (30m)](http://data.ess.tsinghua.edu.cn/)
     - [Gridded Population of the World (GPW), v3 | SEDAC](http://sedac.ciesin.columbia.edu/data/collection/gpw-v3)
     - [Harvard Dataverse](https://dataverse.harvard.edu/)
+    - [KG SERVICES Data](https://api.kjgservices.co.uk) - UK Planning Data API for brownfield land, conservation areas, listed buildings and Article 4 direction areas, searchable by keyword, postcode or UPRN.
     - [Los Angeles GeoHub](http://geohub.lacity.org/)
     - [metro extracts](https://mapzen.com/data/metro-extracts/) - City-sized portions of OpenStreetMap
     - [NetworkRepository.com](http://networkrepository.com/index.php) - The First Interactive Network Repository with Visual Analytics
