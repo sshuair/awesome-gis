@@ -102,6 +102,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [Abc-Map](https://abc-map.fr/) - A lightweight and user-friendly Web GIS. Create, import data from various sources, export maps or share them online freely and easily.
 
 ## Remote Sensing Software
+- [AvanSys Desktop](https://avansys.com.ar/en/desktop?utm_source=github&utm_medium=listing&utm_campaign=directorios&utm_content=ficha-en) - Desktop software for Windows and Mac that turns agricultural drone photos into orthomosaics, vegetation indices, weed maps and prescription maps (commercial, 14-day free trial).
 - [eCognition](http://www.ecognition.com/suite/ecognition-developer) - A powerful development environment for object-based image analysis.
 - [ENVI](https://www.harris.com/solution/envi) :star2: - A geospatial imagery analysis and processing software.
 - [ERDAS IMAGINE](https://www.hexagongeospatial.com/products/power-portfolio/erdas-imagine) :star2: - A geospatial imagery analysis and processing software.
