@@ -1049,6 +1049,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
 - [thematicmapping](http://blog.thematicmapping.org/)
+- [Walk and Guess](https://walkandguess.com/) - Free, zero-login 3D street-walking geography game across hundreds of historic world cities in 180+ countries with live local weather and cultural cards.
 
 ## Other
 ### Data Formats
