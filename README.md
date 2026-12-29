@@ -1049,6 +1049,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
 - [thematicmapping](http://blog.thematicmapping.org/)
+- [Vacation Weather Map](https://vacationweathermap.com/en/) - World map that shows where the weather fits your travel month, from 1991 to 2020 climate data.
 
 ## Other
 ### Data Formats
