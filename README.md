@@ -440,6 +440,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw) - Draw tools for mapbox-gl-js.
 - [mapboxgl-powerbi](https://github.com/mapbox/mapboxgl-powerbi) - Mapbox GL PowerBI custom visual.
 - [mapshaper](https://github.com/mbloch/mapshaper) - Tools for editing Shapefile, GeoJSON, TopoJSON and CSV files.
+- [map-track-pos](https://github.com/utilmind/map-track-pos) - Save, restore and share map views in Leaflet, MapLibre GL JS and Mapbox GL JS using localStorage and the URL hash.
 - [Moveet](https://github.com/ivannovazzi/moveet) - Real-time vehicle fleet simulator with A* pathfinding on real road networks.
 - [NASA WebWorldWind](https://github.com/NASAWorldWind/WebWorldWind) - The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages.
 - [OpenLayers](http://openlayers.org/)  - Open source AJAX library.
