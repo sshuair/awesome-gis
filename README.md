@@ -1049,6 +1049,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
 - [thematicmapping](http://blog.thematicmapping.org/)
+- [WorldSkiMap](https://worldskimap.com/) - Interactive 3D atlas of 5,783 global ski resorts with OSM pistes, 7-day snow forecasts, and an open CC-BY-4.0 dataset and keyless API.
 
 ## Other
 ### Data Formats
