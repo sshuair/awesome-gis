@@ -436,6 +436,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [Leaflet](http://leafletjs.com/)  - Open-Source JavaScript Library for Mobile-Friendly Interactive Maps.
 - [leaflet-geoserver-request](https://github.com/iamtekson/leaflet-geoserver-request) - This is the small library which helps to connect geoserver with leaflet. Using this library, we can make WMS, WFS, getLegendGraphic, WMS-Image request.
 - [Leaflet TimeDimension](https://github.com/socib/Leaflet.TimeDimension) - Add time dimension capabilities on a Leaflet map.
+- [local-seo-grid-radius-calc](https://github.com/blureshot/local-seo-grid-radius-calc) - Generates a grid of coordinates around a point and exports it as CSV or GeoJSON.
 - [LuciadRIA](http://www.luciad.com/solutions/luciadria) - A JavaScript library for 3D globes and maps, with support for military symbology and desktop-like performance
 - [mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw) - Draw tools for mapbox-gl-js.
 - [mapboxgl-powerbi](https://github.com/mapbox/mapboxgl-powerbi) - Mapbox GL PowerBI custom visual.
