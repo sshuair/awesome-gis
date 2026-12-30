@@ -998,6 +998,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Citi Bike Trip Histories](https://www.citibikenyc.com/system-data)
     - [Crime Brasil](https://crimebrasil.com.br) - Brazilian crime incidents geocoded by neighborhood (RS, 2.99M records) and municipality (MG, RJ) with free REST API.
     - [ZipCheckup](https://zipcheckup.com/) - Free ZIP-level environmental data platform with 17 verticals (water quality, air quality, PFAS, radon, flood risk) for 42K US ZIP codes. Public API, CC BY 4.0.
+    - [shinnslist.](https://shinnslist.com/find) - Free-to-browse US parcel and specialty property atlas (142.9M+ parcels, 2,904 counties, 177 verified niche maps) plus 25 zero-PII CC BY 4.0 CSV data packs on [GitHub](https://github.com/shinnjr/shinnslist-open-data).
 
 ## News Sites
 - [canadiangis](http://canadiangis.com/)
