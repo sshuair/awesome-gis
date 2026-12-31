@@ -998,6 +998,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Citi Bike Trip Histories](https://www.citibikenyc.com/system-data)
     - [Crime Brasil](https://crimebrasil.com.br) - Brazilian crime incidents geocoded by neighborhood (RS, 2.99M records) and municipality (MG, RJ) with free REST API.
     - [ZipCheckup](https://zipcheckup.com/) - Free ZIP-level environmental data platform with 17 verticals (water quality, air quality, PFAS, radon, flood risk) for 42K US ZIP codes. Public API, CC BY 4.0.
+    - [EveryLandmark](https://github.com/AlbertAZ1992/every-landmark) - Open-source library of 42 rights-reviewed low-poly 3D city landmark GLBs across 31 cities (near/far LOD, metres, Y-up) with editable procedural recipes and documented sources.
 
 ## News Sites
 - [canadiangis](http://canadiangis.com/)
