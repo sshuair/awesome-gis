@@ -926,6 +926,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 ### DaaS
 - [Descartes Labs](https://www.descarteslabs.com/solutions.html) - A platform for complex global systems.
 - [Google Earth Engine](https://earthengine.google.com/) - A planetary-scale platform for Earth science data & analysis.
+- [NIMBO](https://docs.nimbo.earth/guides/monthly-satellite-basemap-api/) - Monthly satellite basemaps via TMS, WMTS and WMS, with global 10 m Sentinel-2 mosaics and, where available, 2.5 m RGB imagery derived by super-resolution.
 - [Radiant Earth](https://www.radiant.earth/) - A platform for connecting people globally to Earth imagery, geospatial data, tools and knowledge to meet the world’s most critical challenges.
 
 ### SaaS
