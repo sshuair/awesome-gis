@@ -1048,6 +1048,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [roads to rome](http://roadstorome.moovellab.com/) - roads to ROME
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
+- [Timeline Visualizer](https://maptimelinevisualizer.com/) - Browser-local cartographic route animator that renders on-device Google Maps Timeline JSON exports or multi-city itineraries into 1080p MP4 videos over Natural Earth vector geometry and NASA night lights, with 180-degree antimeridian great-circle splitting and 5 km residence masking.
 - [thematicmapping](http://blog.thematicmapping.org/)
 
 ## Other
