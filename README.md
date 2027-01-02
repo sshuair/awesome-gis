@@ -120,6 +120,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [CityEngine](http://www.esri.com/software/cityengine/) - Advanced 3D modeling software.
 - [DEM Net Elevation API](https://elevationapi.com) - 3D terrain model generation online from open data (DEM, OSM) and imagery, exports to STL and glTF.
 - [Earth Enterprise](https://github.com/google/earthenterprise) - the open source release of Google Earth Enterprise, a geospatial application which provides the ability to build and host custom 3D globes and 2D maps.
+- [Geoscope 3D](https://asturksever.github.io/Geoscope/) - Open-source interactive 3D globe and cross-verified registry of 1,700+ real-world 3D/4D city digital twins, open LiDAR/CityGML datasets, and geospatial toolkits across 580+ cities ([GitHub](https://github.com/asturksever/Geoscope)).
 - [Google Earth](http://earth.google.com/) - A computer program that renders a 3D representation of Earth based on satellite imagery.
 - [halfmaps](https://www.halfmaps.io/) - 3D map exporter that converts real-world geospatial data into models for CAD, GIS, and 3D workflows, with export formats like GLTF, OBJ, STL, and 3MF.
 - [Skyline](http://www.skylineglobe.com/SkylineGlobe/corporate/Default.aspx?) - 3D desktop and web-based applications, enabling an enterprise to build, edit, navigate, query, and analyze realistic 3D environments.
