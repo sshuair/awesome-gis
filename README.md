@@ -998,6 +998,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
     - [Citi Bike Trip Histories](https://www.citibikenyc.com/system-data)
     - [Crime Brasil](https://crimebrasil.com.br) - Brazilian crime incidents geocoded by neighborhood (RS, 2.99M records) and municipality (MG, RJ) with free REST API.
     - [ZipCheckup](https://zipcheckup.com/) - Free ZIP-level environmental data platform with 17 verticals (water quality, air quality, PFAS, radon, flood risk) for 42K US ZIP codes. Public API, CC BY 4.0.
+    - [China City Atlas](https://github.com/myc20102026-alt/china-city-atlas) - 3,555 Chinese populated places (2,212 with Chinese names) as CSV/JSON/GeoJSON from GeoNames (CC BY 4.0), with a zero-dependency offline explorer.
 
 ## News Sites
 - [canadiangis](http://canadiangis.com/)
